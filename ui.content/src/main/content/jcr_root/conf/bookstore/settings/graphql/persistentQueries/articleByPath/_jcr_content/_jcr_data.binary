@@ -1,0 +1,15 @@
+query($path:String!){
+  articlescfmByPath(_path:$path){
+    item{
+      title
+      description{
+        plaintext
+      }
+      image{
+        ... on ImageRef{
+          _path
+        }
+       }
+    }
+}
+}

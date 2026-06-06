@@ -1,0 +1,16 @@
+query {
+  articlescfmPaginated(
+    first: 1) {
+    edges {
+      node {
+        title
+        _path
+      }
+    }
+
+    pageInfo {
+      endCursor
+      hasNextPage
+    }
+  }
+}

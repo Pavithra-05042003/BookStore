@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="nt:unstructured"
+    jcr:title="Tools"
+    id="cq-tools"
+    order="{Long}200">
+    <custom-tool
+        jcr:primaryType="nt:unstructured"
+        jcr:title="Bhasaka Custom Tool"
+        id="my-tool">
+        <tool1
+            jcr:description="This is my custom tool1"
+            jcr:primaryType="nt:unstructured"
+            jcr:title="My Custom Tool1"
+            href="/editor.html/content/bookstore/us/en/custom-tool-page.html"
+            icon="channel"
+            id="custom-tool1"/>
+    </custom-tool>
+</jcr:root>

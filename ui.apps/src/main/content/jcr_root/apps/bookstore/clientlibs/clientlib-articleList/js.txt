@@ -1,0 +1,4 @@
+#base=js
+
+articles.js
+products.js

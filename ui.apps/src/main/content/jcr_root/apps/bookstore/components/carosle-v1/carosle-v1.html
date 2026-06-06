@@ -1,0 +1,25 @@
+
+<sly data-sly-use.model="com.bookstore.core.models.CarouselV1Model"/>
+
+<div class="carousel-v1">
+
+    <div data-sly-list.item="${model.items}">
+
+        <div class="carousel-item">
+
+            <img src="${item.image}" alt="${item.title}" />
+
+            <div class="carousel-content">
+                <h2>${item.title}</h2>
+
+                <a href="${item.buttonLink}"
+                   data-sly-test="${item.buttonText}">
+                    ${item.buttonText}
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

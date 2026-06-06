@@ -1,0 +1,32 @@
+.carousel-wrapper {
+  position: relative;
+  width: 50%;
+  overflow: hidden;
+    align-items:center;
+    justify-content
+}
+
+.carousel {
+  display: flex;
+  flex-direction: row;
+  overflow: hidden; /* hide overflow */
+  scroll-behavior: smooth;
+  width: 100%;
+}
+
+.carousel-item {
+  flex: 0 0 100%;   /* each item takes full width */
+  scroll-snap-align: start;
+  background: #fff;
+  border-radius: 8px;
+  padding: 15px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+}
+
+.carousel-item img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 6px;
+}

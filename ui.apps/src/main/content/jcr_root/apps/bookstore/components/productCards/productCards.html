@@ -1,0 +1,14 @@
+<sly data-sly-use.clientlib="/libs/granite/sightly/templates/clientlib.html"/>
+<sly data-sly-call="${clientlib.all @ categories='bookstore.products'}"/>
+<div class="products-component">
+
+    <div class="search-container">
+        <input type="text" id="searchInput"  class="search-input" placeholder="Search products..." />
+    </div>
+
+    <div id="productCards" class="products-wrapper">
+        <div class="loading-message">
+            Loading products...
+        </div>
+    </div>
+</div>

@@ -1,0 +1,45 @@
+#
+# This file contains the request headers, and can be customized.
+#
+# By default, it includes the default client headers.
+#
+
+  "x-user-region"
+  "X-Forwarded-Proto"
+"X-Forwarded-SSL-Certificate"
+"X-Forwarded-SSL-Client-Cert"
+"X-Forwarded-SSL"
+"X-Forwarded-Protocol"
+"CSRF-Token"
+"referer"
+"user-agent"
+"from"
+"content-type"
+"content-length"
+"accept-charset"
+"accept-encoding"
+"accept-language"
+"accept"
+"host"
+"if-match"
+"if-none-match"
+"if-range"
+"if-unmodified-since"
+"max-forwards"
+"range"
+"cookie"
+"depth"
+"translate"
+"expires"
+"date"
+"if"
+"lock-token"
+"x-expected-entity-length"
+"destination"
+"Sling-uploadmode"
+"x-requested-with"
+"If-Modified-Since"
+"Authorization"
+"x-request-id"
+
+  

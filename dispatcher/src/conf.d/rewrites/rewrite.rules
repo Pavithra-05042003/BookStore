@@ -1,0 +1,62 @@
+#
+# This file contains the rewrite rules, and can be customized.
+#
+# By default, it includes just the rewrite rules. You can
+# add rewrite rules to this file but you should still include
+# the default rewrite rules.
+
+Include conf.d/rewrites/default_rewrite.rules
+
+# rewrite for root redirect
+
+#RewriteCond %{REQUEST_URI} !^/apps
+#RewriteCond %{REQUEST_URI} !^/bin
+#RewriteCond %{REQUEST_URI} !^/content
+#RewriteCond %{REQUEST_URI} !^/etc
+#RewriteCond %{REQUEST_URI} !^/home
+#RewriteCond %{REQUEST_URI} !^/libs
+#RewriteCond %{REQUEST_URI} !^/saml_login
+#RewriteCond %{REQUEST_URI} !^/system
+#RewriteCond %{REQUEST_URI} !^/tmp
+#RewriteCond %{REQUEST_URI} !^/var
+#RewriteCond %{REQUEST_URI} !^/conf/(.+\.jpe?g|.+\.png|.+\.svg)$
+#RewriteCond %{REQUEST_URI} (.html|.jpe?g|.png|.svg)$
+#RewriteRule ^/(.*)$ /content/${CONTENT_FOLDER_NAME}/$1 [PT,L]
+
+RewriteRule ^/content/ - [PT,L]
+RewriteRule ^/etc.clientlibs/ - [PT,L]
+RewriteRule ^/libs/ - [PT,L]
+RewriteRule ^/apps/ - [PT,L]
+RewriteRule ^/system/ - [PT,L]
+RewriteRule ^/bin/ - [PT,L]
+RewriteRule ^/content/dam/ - [PT,L]
+
+# ------------------------------------------------
+# Redirect AEM generated URLs -> clean URLs
+# ------------------------------------------------
+
+RewriteRule ^/us/en/about\.html$ /about [R=301,L]
+
+RewriteRule ^/us/en/cart\.html$ /cart [R=301,L]
+
+RewriteRule ^/us/en/dynamic-data\.html$ /dynamic-data [R=301,L]
+
+RewriteRule ^/us/en/articles\.html$ / [R=301,L]
+
+# ------------------------------------------------
+# Internal rewrites
+# ------------------------------------------------
+
+RewriteRule ^/?$ /content/bookstore/us/en/articles.html [PT,L]
+
+RewriteRule ^/about/?$ /content/bookstore/us/en/about.html [PT,L]
+
+RewriteRule ^/cart/?$ /content/bookstore/us/en/cart.html [PT,L]
+
+RewriteRule ^/dynamic-data/?$ /content/bookstore/us/en/dynamic-data.html [PT,L]
+
+# ------------------------------------------------
+# Generic shortened URLs
+# ------------------------------------------------
+
+RewriteRule ^/us/en/(.*)\.html$ /content/bookstore/us/en/$1.html [PT,L]

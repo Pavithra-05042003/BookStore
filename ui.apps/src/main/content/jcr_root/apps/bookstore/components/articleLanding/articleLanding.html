@@ -1,0 +1,43 @@
+<h1>hii</h1>
+<sly data-sly-use.model="com.bookstore.core.models.ArticleDetailsModel" />
+${model}
+<div class="articles-landing">
+
+
+    <div data-sly-test="${model.articles.size == 0}">
+        <p>No articles available.</p>
+    </div>
+
+    <!-- Articles List -->
+
+    <div class="articles-container" data-sly-list.article="${model.articleDetailsList}">
+        ${article}
+        <div class="article-card">
+
+            <div class="article-image">
+                <img src="${article.articleImage}" />
+            </div>
+
+            <div class="article-content">
+
+                <h3>${article.articleTitle}</h3>
+
+                <p class="article-date">
+                    ${article.articleDate}
+                </p>
+
+                <p class="article-desc">
+                    ${article.articleDesc}
+                </p>
+
+                <a class="read-more" href="${article.path}.html">
+                    Read More
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>  

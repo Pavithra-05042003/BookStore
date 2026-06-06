@@ -1,0 +1,31 @@
+
+<h1>hello</h1>
+<sly data-sly-use.model="com.bookstore.core.models.GenericCFModel"/>
+
+<div class="article">
+
+    <h2>${model.article.title}</h2>
+
+    <p>${model.article.description}</p>
+
+    <p>
+        Age:
+        ${model.article.age}
+    </p>
+
+    <p>
+        Confirmation:
+        ${model.article.confirmation}
+    </p>
+
+    <p>
+        Date:
+        ${model.article.date}
+    </p>
+
+    <p>
+        Path:
+        ${model.article.path}
+    </p>
+
+</div>

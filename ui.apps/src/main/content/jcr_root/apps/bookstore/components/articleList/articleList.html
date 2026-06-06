@@ -1,0 +1,79 @@
+
+<sly data-sly-use.clientlib=
+"/libs/granite/sightly/templates/clientlib.html"/>
+
+<sly data-sly-call=
+"${clientlib.all @ categories='bookstore.articles'}"/>
+
+ <div class="nav-links">
+        <a href="/content/bookstore/us/en/about.html">About</a>
+
+        <a href="/content/bookstore/us/en/cart.html">Cart</a>
+        <a href="/content/bookstore/us/en/dynamic-data.html">Data</a>
+    </div>
+
+<div class="article-list-component"
+     data-sly-use.model=
+     "com.bookstore.core.models.ArticleListModel">
+
+    <!-- FILTER BUTTONS -->
+
+    <div class="filter-buttons">
+
+        <button class="filter-btn active"
+                data-filter="all">
+            All
+        </button>
+
+        <button class="filter-btn"
+                data-filter="article-fantasy">
+            Fantasy
+        </button>
+
+        <button class="filter-btn"
+                data-filter="article-horror">
+            Horror
+        </button>
+
+        <button class="filter-btn"
+                data-filter="article-motive">
+            Motive
+        </button>
+
+    </div>
+
+    <!-- ARTICLE CONTAINER -->
+
+    <div class="article-container">
+
+        <sly data-sly-repeat.item="${model.articles}">
+
+            <div class="article-card"
+                 data-tag="${item.tag}">
+
+                <div class="article-image">
+
+                    <img src="${item.image}"
+                         alt="${item.title}" />
+
+                </div>
+
+                <div class="article-content">
+
+                    <h3>${item.title}</h3>
+
+                    <div class="article-description">
+
+                        ${item.description @ context='html'}
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </sly>
+
+    </div>
+
+</div>

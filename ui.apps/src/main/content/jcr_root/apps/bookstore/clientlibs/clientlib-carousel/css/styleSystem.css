@@ -1,0 +1,9 @@
+.carousel.image-left img { float: left; margin-right: 10px; }
+.carousel.image-right img { float: right; margin-left: 10px; }
+
+.carousel.text-left { text-align: left; }
+.carousel.text-right { text-align: right; }
+
+.carousel.bg-light { background-color: #f9f9f9; color: #333; }
+.carousel.bg-dark { background-color: #333; color: #fff; }
+.carousel.bg-custom { background: var(--custom-bg, #e0f7fa); }

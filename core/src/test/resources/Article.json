@@ -1,0 +1,17 @@
+{
+  "articlePath": "/content/articles",
+  "articlecount": 2,
+  "sling:resourceType": "8",
+  "article1": {
+    "sling:resourceType": "8",
+    "title": "First Article"
+  },
+  "article2": {
+    "sling:resourceType": "8",
+    "title": "Second Article"
+  },
+  "article3": {
+    "sling:resourceType": "otherType",
+    "title": "Skipped Article"
+  }
+}

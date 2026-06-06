@@ -1,0 +1,74 @@
+#
+# This file contains the filter ACL, and can be customized.
+#
+
+$include "./default_filters.any"
+
+# Allow components JSON model
+/0101
+{
+    /type "allow"
+    /extension "json"
+    /selectors "model"
+    /path "/content/*"
+}
+
+# Allow manifest.webmanifest files
+/0102
+{
+    /type "allow"
+    /extension "webmanifest"
+    /path "/content/*/manifest"
+}
+
+# Allow servlet
+/0103
+{
+    /type "allow"
+    /method "GET"
+    /url "/bin/cards"
+}
+
+# Allow rewritten URLs
+/0104
+{
+    /type "allow"
+    /method "GET"
+    /url "/about"
+}
+
+/0105
+{
+    /type "allow"
+    /method "GET"
+    /url "/cart"
+}
+
+/0106
+{
+    /type "allow"
+    /method "GET"
+    /url "/dynamic-data"
+}
+
+
+/0107
+{
+    /type "allow"
+    /method "GET"
+    /url "/"
+}
+
+/0110
+{
+    /type "allow"
+    /method "GET"
+    /url "/etc.clientlibs/*"
+}
+
+/0111
+{
+    /type "allow"
+    /method "GET"
+    /url "/us/en/*"
+}

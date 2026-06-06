@@ -1,0 +1,18 @@
+<sly data-sly-use.templates="core/wcm/components/commons/v1/templates.html"/>
+<sly data-sly-call="${templates.placeholder @ isEmpty=true}"/>
+
+<sly data-sly-test="${properties.showButton}">
+
+    <sly
+        data-sly-resource="${'button' @ resourceType='core/wcm/components/button/v2/button'}">
+    </sly>
+
+</sly>
+
+<sly data-sly-test="${!properties.showButton}">
+
+    <sly
+        data-sly-resource="${'image' @ resourceType='core/wcm/components/image/v3/image'}">
+    </sly>
+
+</sly>

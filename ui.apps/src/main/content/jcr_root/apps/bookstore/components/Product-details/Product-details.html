@@ -1,0 +1,20 @@
+<sly data-sly-use.productModel="com.bookstore.core.models.ProductDetails"/>
+<h1>${productModel.productTitle}</h1>
+<p>${productModel.description @ context='html'}</p>
+
+<h2>${productModel.category}</h2>
+
+<ul data-sly-list.item="${productModel.productMulti}">
+    
+    <li data-sly-test="${!item.expired}" style = "background-color : ${item.color @context = 'styleString'};">
+        Product Title : <h3>${item.prdTitle}</h3>
+        Product Price : <span>${item.price}</span> <br/>
+        Product Image : <br/> <img src = "${item.imgPath}"/> <br/>
+        Product Tag : <span>${item.tag}</span> <br/>
+    </li>
+
+    <li data-sly-test="${item.expired}">
+        <h4>Product has been expired bro</h4>
+    </li>
+
+</ul>

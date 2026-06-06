@@ -1,0 +1,15 @@
+query {
+   articlescfmList{
+    items {
+      title
+      description{
+        plaintext
+      }
+      image {
+        ... on ImageRef {
+          _path
+        }
+      }
+    }
+  }
+}

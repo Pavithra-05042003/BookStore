@@ -1,0 +1,21 @@
+<sly data-sly-use.model="com.bookstore.core.models.CarouselV1Model"/>
+<sly data-sly-use.clientlib="/libs/granite/sightly/templates/clientlib.html"
+     data-sly-call="${clientlib.all @ categories='bookstore.carousel'}"/>
+
+<div class="carousel-wrapper">
+  <!-- Navigation buttons -->
+  <button class="carousel-button prev">&#10094;</button>
+
+  <!-- Carousel container -->
+  <div class="carousel ${model.styleClasses}">
+    <sly data-sly-list.item="${model.items}">
+      <div class="carousel-item">
+        <img src="${item.image}" alt="${item.title}">
+        <h3>${item.title}</h3>
+        <a href="${item.buttonLink}" class="btn">${item.buttonText}</a>
+      </div>
+    </sly>
+  </div>
+
+  <button class="carousel-button next">&#10095;</button>
+</div>

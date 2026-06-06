@@ -1,0 +1,22 @@
+query GetGenericByPath($cfPath: String!) {
+  genericCmfByPath(_path: $cfPath) {
+    item {
+      title
+      description {
+        plaintext
+      }
+      age
+      confirmation
+      date
+      addCfm {
+        _path
+      }
+      image {
+        ... on ImageRef {
+          _path
+        }
+      }
+      _path
+    }
+  }
+}
